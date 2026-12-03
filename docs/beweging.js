@@ -28,7 +28,8 @@
   }
   function kies(naam) {
     $$('.keuze button').forEach(b => b.setAttribute('aria-pressed', b.dataset.kies === naam));
-    const reeks = $$('.reeks').find(x => { const ja = x.dataset.reeks === naam; x.classList.toggle('toon', ja); return ja; });
+    $$('.reeks').forEach(x => x.classList.toggle('toon', x.dataset.reeks === naam)); // elke reeks langs, anders blijft de cursus staan na terug naar sessie
+    const reeks = $(`.reeks[data-reeks="${naam}"]`);
     items = $$('li', reeks); const n = items.length, b = Math.PI / n; midden = items.map((_, i) => -Math.PI / 2 + b * (i + .5)); vakken = []; nu = -1;
     waaier.textContent = ''; const svg = el('svg', { viewBox: '10 16 580 330' }, waaier);
     items.forEach((li, i) => {
