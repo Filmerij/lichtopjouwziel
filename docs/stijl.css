@@ -44,7 +44,7 @@ nav a{text-decoration:none}.merk{font:1.3rem C,serif;margin-right:auto;white-spa
 .opl li{break-inside:avoid;display:grid;grid-template-columns:3.6rem 1fr;gap:1rem;padding:.8rem 0;border-top:1px solid var(--lijn);line-height:1.55}.opl li>span i{display:block;font-style:normal;padding:.45rem 0}.opl li>span i:first-child{padding-top:0}.opl li>span i:last-child{padding-bottom:0}.opl li>span i+i{border-top:1px solid rgba(122,86,18,.2)}.opl b{font:1.2rem/1.4 C,serif;font-weight:400;color:var(--goud-d)}
 .aanbod li{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.15fr) minmax(0,.95fr);gap:clamp(1rem,3vw,3rem);padding:2rem 0;border-top:1px solid var(--lijn);align-items:baseline}.aanbod li:last-child{border-bottom:1px solid var(--lijn)}
 .aanbod h3{font-size:clamp(1.5rem,2.3vw,1.9rem)}.aanbod dl{display:grid;gap:.25rem}.aanbod dl div{display:flex;gap:1rem;justify-content:space-between;align-items:baseline}dt{color:var(--zacht)}.prijs{font:1.7rem/1.2 C,serif;white-space:nowrap}.aanbod dd{text-align:right}
-.uitspraak{text-align:center;max-width:58rem}
+.uitspraak{text-align:center;max-width:58rem}.uitspraak .na{margin-top:1.4rem;font:1.4rem/1.45 C,Georgia,serif;color:var(--zacht)}
 
 .hoekop{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between;margin-bottom:clamp(1.6rem,3vw,2.6rem)}.hoekop h2{margin:0}
 .keuze{display:none}.script .keuze{display:flex;border:1px solid var(--lijn);border-radius:99px;padding:.25rem;background:rgba(255,255,255,.6)}
