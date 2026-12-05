@@ -83,7 +83,9 @@
   const rol = () => { const m = d.scrollHeight - innerHeight; halmen.style.transform = `translateY(${(-klem(scrollY / Math.max(1, m), 0, 1) * (halmen.offsetHeight - innerHeight)).toFixed(1)}px)`; };
   if (beweegt) { addEventListener('scroll', rol, { passive: true }); addEventListener('resize', rol); rol(); }
 
+  // De spreuk verschijnt woord voor woord, met een korte pauze tussen de twee zinnen
+  if (beweegt) { let n = 0; $$('.spreuk .r').forEach((r, k) => { n += k ? 3 : 0; r.innerHTML = r.textContent.split(' ').map(w => `<span class="w" style="--i:${n++}">${w}</span>`).join(' '); }); }
   const kijk = new IntersectionObserver(l => l.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); kijk.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
-  $$('.op, main h2, .ankh').forEach(e => kijk.observe(e));
+  $$('.op, main h2, .ankh, .spreuk').forEach(e => kijk.observe(e));
   d.classList.add('klaar'); start();
 })();
