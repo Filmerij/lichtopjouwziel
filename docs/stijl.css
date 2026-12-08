@@ -77,3 +77,20 @@ footer{display:flex;flex-wrap:wrap;gap:.3rem 2rem;justify-content:center;padding
 @media(max-width:860px){.hero{grid-template-columns:1fr;gap:2.2rem;padding-top:5.5rem;text-align:center}.hero .t>p{margin-inline:auto}.knoppen{justify-content:center}.raam{order:-1;width:min(86%,50svh)}
 .twee,.twee.om,.kaartwerk{grid-template-columns:1fr}.leeg{width:min(78%,20rem)}.aanbod li{grid-template-columns:1fr;gap:.8rem}.stappen{min-height:0}}
 @media(max-width:560px){nav .knop{display:none}.prak,form{grid-template-columns:1fr}.prak .breed{grid-column:auto}.knoppen .knop{width:100%}.waaier text{font-size:22px}.waaier .nr{font-size:18px}}
+
+/* Inhoud van de cursussen: twee kolommen waarvan de blokken naast elkaar gelijk beginnen (subgrid) */
+.cursussen{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(2rem,6vw,5.5rem)}
+.cursussen article{display:grid;grid-row:span 4;grid-template-rows:subgrid;align-content:start}
+.cursussen h3{font-size:clamp(1.6rem,2.6vw,2.1rem);padding-bottom:.9rem;border-bottom:1px solid var(--lijn)}
+.cursussen article>div{padding-top:1.4rem}.cursussen p+p{margin-top:1rem}
+.leer{font:1.3rem/1.35 C,Georgia,serif;margin-bottom:.6rem}
+.punten li{position:relative;padding:.45rem 0 .45rem 1.5rem;border-top:1px solid rgba(122,86,18,.2)}.punten li::before{content:"";position:absolute;left:.15rem;top:1.05rem;width:7px;height:7px;border-radius:50%;border:1px solid var(--goud);background:#fff4cf}
+.slot{border-top:1px solid var(--lijn);margin-top:1.4rem}.slot .na{font:1.3rem/1.45 C,Georgia,serif}.slot b{font-weight:600;color:var(--goud-d);margin-right:.4rem}
+
+/* Robert Detzler */
+.foto{margin:0;text-align:center}.foto .portret{margin-bottom:1.6rem}.foto figcaption{font-size:.95rem;color:var(--zacht)}
+#detzler h2{margin-bottom:1.4rem}
+blockquote{font:italic clamp(1.3rem,2.2vw,1.6rem)/1.5 C,Georgia,serif;border-left:1px solid var(--goud);padding-left:1.5rem}
+blockquote .bron{font:normal .98rem/1.5 K,sans-serif;color:var(--zacht);margin-top:1rem}
+.verhaal{columns:2 22rem;column-gap:clamp(2rem,6vw,5.5rem);margin-top:clamp(2.5rem,5vw,4rem)}.verhaal p{break-inside:avoid;margin-bottom:1.1rem}
+@media(max-width:860px){.cursussen{grid-template-columns:1fr;gap:3.5rem}.cursussen article{display:block}}
