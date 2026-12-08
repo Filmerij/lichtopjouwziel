@@ -10,8 +10,9 @@
 <script>/* zonder script of met "minder beweging" blijft alles gewoon leesbaar */
 (function(d){d.classList.add("script");if(!matchMedia("(prefers-reduced-motion: reduce)").matches){d.classList.add("js");setTimeout(function(){if(!d.classList.contains("klaar"))d.classList.remove("js")},3000)}})(document.documentElement)</script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="stijl.css?v=3fb3cc1e">
-<script src="beweging.js?v=3fb3cc1e" defer></script>
+<link rel="stylesheet" href="stijl.css?v=f1a5e968">
+<script src="beweging.js?v=f1a5e968" defer></script>
+<script src="formulier.js?v=f1a5e968" defer></script>
 </head>
 <body>
 <div class="halmen" aria-hidden="true"></div>
@@ -150,9 +151,14 @@
 <section id="srt">
   <h2>Waarmee ik werk</h2>
   <div class="twee om">
-    <img class="portret op" src="beeld/bibliotheek.webp" alt="Een oude bibliotheek met boekenkasten over vier verdiepingen onder een glazen dak" width="900" height="900">
+    <div class="leeg op" data-volgt="pendelfoto">Foto volgt: pendelen boven een SRT-kaart</div>
     <div>
       <p class="op">Tijdens een SRT-sessie werk ik met de originele SRT-methodiek: Spiritual Response Therapy van Robert Detzler. Daarbij gebruik ik een pendel en 32 originele SRT-kaarten.</p>
+    </div>
+  </div>
+  <div class="twee om tweede">
+    <img class="portret op" src="beeld/bibliotheek.webp" alt="Een oude bibliotheek met boekenkasten over vier verdiepingen onder een glazen dak" width="900" height="900">
+    <div>
       <p class="op">Bij de Basis- en de Advanced-cursus werk ik met de originele SRT-methodiek, verdeeld in overzichtelijke modules. We gaan samen op zoek in de Akasha-kronieken, je zielenarchief. Je krijgt een pendel en een boek van Robert Detzler, de originele pendelkaarten en een duidelijk handboek waarin je de behandelde stof kunt nalezen. Een pen en een schrift voor aantekeningen liggen voor je klaar. Dit zit allemaal bij de cursusprijs inbegrepen.</p>
       <p class="op">SRT houdt zich niet bezig met waarzeggen of voorspellen. Het is puur een energetische methodiek, gericht op het opsporen en zuiveren van negatieve energieën, blokkades en programma’s, en op zelfontplooiing. Deze methodiek is geen vervanging voor de reguliere geneeskunde, maar kan wel ondersteunend werken bij een genezingsproces.</p>
     </div>
@@ -227,14 +233,16 @@
   <svg class="ankh" viewBox="0 0 100 160" aria-hidden="true"><g fill="none" stroke="#b98a35" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path pathLength="1" d="M47 70C40 56 26 46 26 27A24 24 0 0 1 74 27C74 46 60 56 53 70"/><path pathLength="1" d="M47 70L14 66V82L47 78L44 156H56L53 78L86 82V66L53 70"/></g></svg>
   <h2>Contact</h2>
   <p class="inl">Stuur een bericht, vraag een telefoon- of Zoom-gesprek aan, mail naar <a href="mailto:contact@lichtopjouwziel.nu">contact@lichtopjouwziel.nu</a> of bel mij op <a href="tel:+31652070164">06 52 07 01 64</a>.</p>
-  <form>
+  <form method="post" action="verstuur.php">
     <label>Naam<input name="naam" autocomplete="name" required></label>
     <label>Mailadres<input name="email" type="email" autocomplete="email" required></label>
     <label>Telefoonnummer<input name="telefoon" type="tel" autocomplete="tel"></label>
     <label class="vol">Bericht<textarea name="bericht" rows="5" required></textarea></label>
+    <div class="lok" aria-hidden="true"><label>Laat dit veld leeg<input name="aanvulling" tabindex="-1" autocomplete="off"></label></div>
     <button class="knop vol">Verstuur bericht</button>
     <p class="melding" role="status"></p>
-    <p class="pv">Ik gebruik je gegevens alleen voor mijn administratie en bewaar alleen je naam, adres, mailadres en telefoonnummer. Persoonlijke details bewaar ik niet: die vernietig ik meteen na elke sessie of cursus. Op verzoek verwijder ik je gegevens, behalve wat ik voor mijn administratie moet bewaren.</p>
+    <noscript><p class="pv">Het formulier werkt alleen met JavaScript. Mailen kan naar contact@lichtopjouwziel.nu.</p></noscript>
+    <p class="pv">Ik gebruik je gegevens alleen voor mijn administratie en bewaar alleen je naam, adres, mailadres en telefoonnummer. Persoonlijke details bewaar ik niet: die vernietig ik meteen na elke sessie of cursus. Op verzoek verwijder ik je gegevens, behalve wat ik voor mijn administratie moet bewaren. Zet geen gegevens over je gezondheid in het formulier. Lees ook de <a href="privacy.html">privacyverklaring</a>.</p>
   </form>
 </section>
 </main>

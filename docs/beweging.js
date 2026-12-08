@@ -10,7 +10,6 @@
   document.addEventListener('click', e => { if (!menu.contains(e.target)) menu.open = false; });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') menu.open = false; });
   $$('[data-bericht]').forEach(a => a.addEventListener('click', () => { const t = $('textarea'); if (!t.value) t.value = a.dataset.bericht; }));
-  $('form').addEventListener('submit', e => { e.preventDefault(); $('.melding').textContent = 'Dit is een werkversie, er wordt niets verstuurd.'; });
   const links = $$('.links a');
   const hier = new IntersectionObserver(l => l.forEach(e => { const a = links.find(x => x.hash === '#' + e.target.id); if (a) a.classList.toggle('hier', e.isIntersecting); }), { rootMargin: '-45% 0px -50% 0px' });
   $$('main section[id]').forEach(e => hier.observe(e));

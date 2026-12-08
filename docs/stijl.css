@@ -94,3 +94,7 @@ blockquote{font:italic clamp(1.3rem,2.2vw,1.6rem)/1.5 C,Georgia,serif;border-lef
 blockquote .bron{font:normal .98rem/1.5 K,sans-serif;color:var(--zacht);margin-top:1rem}
 .verhaal{columns:2 22rem;column-gap:clamp(2rem,6vw,5.5rem);margin-top:clamp(2.5rem,5vw,4rem)}.verhaal p{break-inside:avoid;margin-bottom:1.1rem}
 @media(max-width:860px){.cursussen{grid-template-columns:1fr;gap:3.5rem}.cursussen article{display:block}}
+.lok{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}form button:disabled{opacity:.65;cursor:default}
+/* Losse pagina's (privacy, 404) */
+.los main section{max-width:46rem;padding-top:clamp(3rem,7vw,5rem)}.los h1{font-size:clamp(2.4rem,5vw,3.4rem);margin:1.2rem 0 1.4rem}.los h2{font-size:1.6rem;margin:2.2rem 0 .6rem}.los p+p{margin-top:1rem}
+.twee.tweede{margin-top:clamp(3rem,6vw,4.5rem)}@media(min-width:861px){.twee.tweede{grid-template-columns:minmax(0,1fr) minmax(0,.8fr)}.twee.tweede>img{order:2}}
