@@ -73,7 +73,7 @@ footer{display:flex;flex-wrap:wrap;gap:.3rem 2rem;justify-content:center;padding
 @keyframes stijg{from{opacity:0;transform:translateY(1.2rem)}}@keyframes open{from{opacity:0;transform:scale(.96)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
-@media(max-width:1000px){.links{display:none}.menu{display:block}nav{gap:1rem}}
+@media(max-width:1200px){.links{display:none}.menu{display:block}nav{gap:1rem}}
 @media(max-width:860px){.hero{grid-template-columns:1fr;gap:2.2rem;padding-top:5.5rem;text-align:center}.hero .t>p{margin-inline:auto}.knoppen{justify-content:center}.raam{order:-1;width:min(86%,50svh)}
 .twee,.twee.om,.kaartwerk{grid-template-columns:1fr}.leeg{width:min(78%,20rem)}.aanbod li{grid-template-columns:1fr;gap:.8rem}.stappen{min-height:0}}
 @media(max-width:560px){nav .knop{display:none}.prak,form{grid-template-columns:1fr}.prak .breed{grid-column:auto}.knoppen .knop{width:100%}.waaier text{font-size:22px}.waaier .nr{font-size:18px}}
